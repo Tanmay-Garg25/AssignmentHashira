@@ -1,0 +1,13 @@
+{
+  "name": "polynomial-solver",
+  "version": "1.0.0",
+  "description": "Polynomial solver using Lagrange interpolation",
+  "main": "solver.js",
+  "scripts": {
+    "start": "node solver.js",
+    "test": "node solver.js"
+  },
+  "keywords": ["polynomial", "lagrange", "interpolation"],
+  "author": "",
+  "license": "MIT"
+} 
